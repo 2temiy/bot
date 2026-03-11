@@ -1,0 +1,5 @@
+python-telegram-bot==22.6
+openai>=1.108.1
+python-dotenv==1.1.1
+fastapi==0.116.1
+uvicorn[standard]==0.35.0

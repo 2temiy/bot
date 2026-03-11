@@ -1,0 +1,14 @@
+services:
+  - type: web
+    name: tg-ai-moderator-bot
+    runtime: python
+    plan: starter
+    buildCommand: pip install -r requirements.txt
+    startCommand: python main.py
+    envVars:
+      - key: MODE
+        value: webhook
+      - key: HOST
+        value: 0.0.0.0
+      - key: PORT
+        value: 10000
